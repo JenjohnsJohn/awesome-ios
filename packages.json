@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Alamofire/Alamofire",
+    "category": "ios",
+    "registry": "swift",
+    "source": "https://github.com/Alamofire/Alamofire",
+    "usage": "Compose requests and retries",
+    "install": "Xcode \u2192 Add Package Dependencies \u2192 https://github.com/Alamofire/Alamofire"
+  },
+  {
+    "name": "onevcat/Kingfisher",
+    "category": "ios",
+    "registry": "swift",
+    "source": "https://github.com/onevcat/Kingfisher",
+    "usage": "Cache remote images",
+    "install": "Xcode \u2192 Add Package Dependencies \u2192 https://github.com/onevcat/Kingfisher"
+  },
+  {
+    "name": "SnapKit/SnapKit",
+    "category": "ios",
+    "registry": "swift",
+    "source": "https://github.com/SnapKit/SnapKit",
+    "usage": "Express UIKit constraints",
+    "install": "Xcode \u2192 Add Package Dependencies \u2192 https://github.com/SnapKit/SnapKit"
+  },
+  {
+    "name": "groue/GRDB.swift",
+    "category": "ios",
+    "registry": "swift",
+    "source": "https://github.com/groue/GRDB.swift",
+    "usage": "Run SQLite migrations",
+    "install": "Xcode \u2192 Add Package Dependencies \u2192 https://github.com/groue/GRDB.swift"
+  },
+  {
+    "name": "pointfreeco/swift-composable-architecture",
+    "category": "ios",
+    "registry": "swift",
+    "source": "https://github.com/pointfreeco/swift-composable-architecture",
+    "usage": "Test reducer effects",
+    "install": "Xcode \u2192 Add Package Dependencies \u2192 https://github.com/pointfreeco/swift-composable-architecture"
+  },
+  {
+    "name": "airbnb/lottie-ios",
+    "category": "ios",
+    "registry": "swift",
+    "source": "https://github.com/airbnb/lottie-ios",
+    "usage": "Render motion assets",
+    "install": "Xcode \u2192 Add Package Dependencies \u2192 https://github.com/airbnb/lottie-ios"
+  }
+]
